@@ -19,7 +19,7 @@
       "label": "VAT Treatment",
       "fieldtype": "Select",
       "reqd": 1,
-      "options": "Standard Rated\\nZero Rated\\nExempt\\nOutside Scope\\nSuspended"
+      "options": "Standard Rated\nZero Rated\nExempt\nOutside Scope\nSuspended"
     },
     {
       "fieldname": "vat_rate",

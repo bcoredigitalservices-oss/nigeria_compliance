@@ -19,21 +19,21 @@
       "label": "Transaction Type",
       "fieldtype": "Select",
       "reqd": 1,
-      "options": "Goods\\nServices\\nRent\\nCommission\\nConstruction\\nInterest\\nDividend\\nOther"
+      "options": "Goods\nServices\nRent\nCommission\nConstruction\nInterest\nDividend\nOther"
     },
     {
       "fieldname": "supplier_type",
       "label": "Supplier Type",
       "fieldtype": "Select",
       "reqd": 0,
-      "options": "Any\\nIndividual\\nCompany"
+      "options": "Any\nIndividual\nCompany"
     },
     {
       "fieldname": "residency",
       "label": "Recipient Residency",
       "fieldtype": "Select",
       "reqd": 0,
-      "options": "Any\\nResident\\nNon-Resident"
+      "options": "Any\nResident\nNon-Resident"
     },
     {
       "fieldname": "rate",

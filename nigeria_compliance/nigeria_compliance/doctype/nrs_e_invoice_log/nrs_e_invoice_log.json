@@ -27,7 +27,7 @@
       "label": "Transaction Type",
       "fieldtype": "Select",
       "reqd": 1,
-      "options": "Invoice\\nCredit Note\\nDebit Note\\nCancellation",
+      "options": "Invoice\nCredit Note\nDebit Note\nCancellation",
       "default": "Invoice"
     },
     {
@@ -35,7 +35,7 @@
       "label": "Status",
       "fieldtype": "Select",
       "reqd": 1,
-      "options": "Queued\\nSubmitted\\nValidated\\nRejected\\nFailed\\nUnknown Outcome\\nNeeds Configuration\\nNeeds Review\\nCancelled",
+      "options": "Queued\nSubmitted\nValidated\nRejected\nFailed\nUnknown Outcome\nNeeds Configuration\nNeeds Review\nCancelled",
       "default": "Queued"
     },
     {

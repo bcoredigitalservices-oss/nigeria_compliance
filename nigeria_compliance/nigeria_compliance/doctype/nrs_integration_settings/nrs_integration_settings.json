@@ -27,7 +27,7 @@
       "label": "Environment",
       "fieldtype": "Select",
       "reqd": 1,
-      "options": "Sandbox\\nProduction",
+      "options": "Sandbox\nProduction",
       "default": "Sandbox"
     },
     {
@@ -89,7 +89,7 @@
       "label": "Reporting Mode",
       "fieldtype": "Select",
       "reqd": 1,
-      "options": "Self Integration\\nApproved Access Point Provider",
+      "options": "Self Integration\nApproved Access Point Provider",
       "default": "Self Integration"
     },
     {
