@@ -1,0 +1,117 @@
+{
+  "doctype": "DocType",
+  "name": "NRS Integration Settings",
+  "module": "Nigeria Compliance",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 0,
+  "issingle": 1,
+  "autoname": "NRS Integration Settings",
+  "fields": [
+    {
+      "fieldname": "company",
+      "label": "Company",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "options": "Company"
+    },
+    {
+      "fieldname": "enabled",
+      "label": "Enable NRS Integration",
+      "fieldtype": "Check",
+      "reqd": 0,
+      "default": "0"
+    },
+    {
+      "fieldname": "environment",
+      "label": "Environment",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Sandbox\\nProduction",
+      "default": "Sandbox"
+    },
+    {
+      "fieldname": "base_url",
+      "label": "API Base URL",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "authentication_endpoint",
+      "label": "Authentication Endpoint",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "invoice_submission_endpoint",
+      "label": "Invoice Submission Endpoint",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "invoice_status_endpoint",
+      "label": "Invoice Status Endpoint",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "cancellation_endpoint",
+      "label": "Cancellation Endpoint",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "client_id",
+      "label": "Client ID",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "client_secret",
+      "label": "Client Secret",
+      "fieldtype": "Password",
+      "reqd": 0
+    },
+    {
+      "fieldname": "webhook_secret",
+      "label": "Webhook Secret",
+      "fieldtype": "Password",
+      "reqd": 0
+    },
+    {
+      "fieldname": "taxpayer_id",
+      "label": "Company Tax ID",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reporting_mode",
+      "label": "Reporting Mode",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Self Integration\\nApproved Access Point Provider",
+      "default": "Self Integration"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Implementation Notes",
+      "fieldtype": "Small Text",
+      "reqd": 0
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "share": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1
+    }
+  ],
+  "track_changes": 1
+}

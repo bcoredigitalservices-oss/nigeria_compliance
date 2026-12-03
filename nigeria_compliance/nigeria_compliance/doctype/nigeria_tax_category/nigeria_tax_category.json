@@ -1,0 +1,77 @@
+{
+  "doctype": "DocType",
+  "name": "Nigeria Tax Category",
+  "module": "Nigeria Compliance",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 0,
+  "issingle": 0,
+  "autoname": "field:title",
+  "fields": [
+    {
+      "fieldname": "title",
+      "label": "Category Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "vat_treatment",
+      "label": "VAT Treatment",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Standard Rated\\nZero Rated\\nExempt\\nOutside Scope\\nSuspended"
+    },
+    {
+      "fieldname": "vat_rate",
+      "label": "VAT Rate (%)",
+      "fieldtype": "Percent",
+      "reqd": 0
+    },
+    {
+      "fieldname": "hs_code",
+      "label": "HS / Tariff Code",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "effective_from",
+      "label": "Effective From",
+      "fieldtype": "Date",
+      "reqd": 0
+    },
+    {
+      "fieldname": "effective_to",
+      "label": "Effective To",
+      "fieldtype": "Date",
+      "reqd": 0
+    },
+    {
+      "fieldname": "legal_reference",
+      "label": "Legal Reference",
+      "fieldtype": "Small Text",
+      "reqd": 0
+    },
+    {
+      "fieldname": "enabled",
+      "label": "Enabled",
+      "fieldtype": "Check",
+      "reqd": 0,
+      "default": "1"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "share": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1
+    }
+  ],
+  "track_changes": 1
+}

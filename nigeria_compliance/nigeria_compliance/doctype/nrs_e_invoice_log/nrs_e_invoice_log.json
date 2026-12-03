@@ -1,0 +1,121 @@
+{
+  "doctype": "DocType",
+  "name": "NRS E-Invoice Log",
+  "module": "Nigeria Compliance",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 0,
+  "issingle": 0,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "company",
+      "label": "Company",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "options": "Company"
+    },
+    {
+      "fieldname": "erpnext_invoice",
+      "label": "ERPNext Invoice",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "options": "Sales Invoice"
+    },
+    {
+      "fieldname": "transaction_type",
+      "label": "Transaction Type",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Invoice\\nCredit Note\\nDebit Note\\nCancellation",
+      "default": "Invoice"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Queued\\nSubmitted\\nValidated\\nRejected\\nFailed\\nUnknown Outcome\\nNeeds Configuration\\nNeeds Review\\nCancelled",
+      "default": "Queued"
+    },
+    {
+      "fieldname": "nrs_reference",
+      "label": "NRS Reference",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "irn",
+      "label": "IRN",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "submitted_on",
+      "label": "Submitted On",
+      "fieldtype": "Datetime",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "request_payload",
+      "label": "Request Payload",
+      "fieldtype": "Code",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "response_payload",
+      "label": "Response Payload",
+      "fieldtype": "Code",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "qr_data",
+      "label": "QR Data",
+      "fieldtype": "Long Text",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "digital_signature",
+      "label": "Digital Signature",
+      "fieldtype": "Long Text",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "retry_count",
+      "label": "Retry Count",
+      "fieldtype": "Int",
+      "reqd": 0,
+      "read_only": 1,
+      "default": 0
+    },
+    {
+      "fieldname": "error_message",
+      "label": "Error Message",
+      "fieldtype": "Long Text",
+      "reqd": 0,
+      "read_only": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "share": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1
+    }
+  ],
+  "track_changes": 1
+}

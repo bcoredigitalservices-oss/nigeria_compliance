@@ -1,0 +1,104 @@
+{
+  "doctype": "DocType",
+  "name": "Nigeria WHT Rule",
+  "module": "Nigeria Compliance",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 0,
+  "issingle": 0,
+  "autoname": "field:title",
+  "fields": [
+    {
+      "fieldname": "title",
+      "label": "Rule Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "transaction_type",
+      "label": "Transaction Type",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Goods\\nServices\\nRent\\nCommission\\nConstruction\\nInterest\\nDividend\\nOther"
+    },
+    {
+      "fieldname": "supplier_type",
+      "label": "Supplier Type",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "options": "Any\\nIndividual\\nCompany"
+    },
+    {
+      "fieldname": "residency",
+      "label": "Recipient Residency",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "options": "Any\\nResident\\nNon-Resident"
+    },
+    {
+      "fieldname": "rate",
+      "label": "WHT Rate (%)",
+      "fieldtype": "Percent",
+      "reqd": 1
+    },
+    {
+      "fieldname": "minimum_threshold",
+      "label": "Minimum Threshold (NGN)",
+      "fieldtype": "Currency",
+      "reqd": 0
+    },
+    {
+      "fieldname": "effective_from",
+      "label": "Effective From",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_to",
+      "label": "Effective To",
+      "fieldtype": "Date",
+      "reqd": 0
+    },
+    {
+      "fieldname": "tax_account",
+      "label": "WHT Payable Account",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "options": "Account"
+    },
+    {
+      "fieldname": "enabled",
+      "label": "Enabled",
+      "fieldtype": "Check",
+      "reqd": 0,
+      "default": "1"
+    },
+    {
+      "fieldname": "legal_reference",
+      "label": "Legal Reference",
+      "fieldtype": "Small Text",
+      "reqd": 0
+    },
+    {
+      "fieldname": "conditions",
+      "label": "Conditions / Exemptions",
+      "fieldtype": "Small Text",
+      "reqd": 0
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "share": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1
+    }
+  ],
+  "track_changes": 1
+}

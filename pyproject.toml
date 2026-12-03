@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nigeria_compliance"
+version = "0.1.0"
+description = "Nigeria compliance integration framework for ERPNext"
+authors = [{name = "Custom"}]
+license = {text = "MIT"}
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["nigeria_compliance"]
